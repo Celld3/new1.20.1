@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.github.L_Ender.cataclysm.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8.7",
+  "refmap": "cataclysm.refmap.json",
+  "plugin": "com.github.L_Ender.cataclysm.CataclysmMixinPlugin",
+  "mixins": [],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

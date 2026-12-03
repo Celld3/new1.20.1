@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "cataclysm",
+	"version": "${version}",
+	"name": "L_Ender's Cataclysm (Fabric 26.1 port)",
+	"description": "Personal, non-distributed Fabric port. Upstream is CC BY-NC-ND 4.0 by L_Ender.",
+	"authors": ["L_Ender"],
+	"contributors": ["Fabric 26.1 port: private use"],
+	"license": "CC-BY-NC-ND-4.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.github.L_Ender.cataclysm.Cataclysm"],
+		"client": ["com.github.L_Ender.cataclysm.client.CataclysmClient"]
+	},
+	"mixins": [
+		"cataclysm.mixins.json",
+		{
+			"config": "cataclysm.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
